@@ -5,3 +5,4 @@ Welcome to the movement_primitives wiki!
 ## Features
 
 * Add MinimumJerkTrajectory
+* Introduce WeightParametersMixin for DMPs that provides the additional property `n_weights`
